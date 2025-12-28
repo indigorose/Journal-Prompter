@@ -71,3 +71,4 @@ if message:
 else:
     print("No message triggered today.")
 
+# TODO: update to email testing. 
